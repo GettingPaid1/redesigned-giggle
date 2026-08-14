@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.silvergardenhotelowerri.com/sitemap.xml
